@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400164309400",
+    "project_id": "iti-cu",
+    "storage_bucket": "iti-cu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400164309400:android:b05198fbbc23b4dcdcc3ed",
+        "android_client_info": {
+          "package_name": "com.example.iti_cu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHIaamfuheQshq_VnZEsU360OCCEgEBK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
